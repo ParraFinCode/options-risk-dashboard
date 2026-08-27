@@ -1,0 +1,6 @@
+gs-quant
+streamlit
+pandas
+numpy
+scipy
+yfinance
